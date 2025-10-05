@@ -1,0 +1,5 @@
+{
+  "name": "GuardianAI: Fraud Detection",
+  "description": "An AI-powered fraud detection system to analyze and identify suspicious e-commerce product reviews and promotion links in real-time, protecting businesses and enhancing customer trust.",
+  "requestFramePermissions": []
+}
